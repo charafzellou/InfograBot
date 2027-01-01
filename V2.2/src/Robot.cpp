@@ -128,6 +128,7 @@ void Robot::corp()
             glBindTexture(GL_TEXTURE_2D, texture);
             gluCylinder(params, 0.5, 0.1, 1.0, 54, 54);
         glPopMatrix();
+    gluDeleteQuadric(params);
 }
 void Robot::brasGauche()
 {
@@ -176,6 +177,7 @@ void Robot::brasGauche()
         glPopMatrix();
 
     glPopMatrix();
+    gluDeleteQuadric(params);
 }
 void Robot::brasDroit()
 {
@@ -224,6 +226,7 @@ void Robot::brasDroit()
             glTranslatef(-1.0, 0.0, 0.0);
         glPopMatrix();
     glPopMatrix();
+    gluDeleteQuadric(params);
 }
 void Robot::Draw()
 {

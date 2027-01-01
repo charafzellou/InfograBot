@@ -76,9 +76,9 @@ void Map::DrawGround()
     b->SetTexture(SPHERE, ListeTextures[19]);
     b->Draw();
     */
-    Robot *r = new Robot(1.0f,1.0f,1.0f);
-    r->texture = ListeTextures[19];
-    r->Draw();
+    Robot r(1.0f,1.0f,1.0f);
+    r.texture = ListeTextures[19];
+    r.Draw();
 }
 
 void Map::DrawSkybox(Camera *cam)
