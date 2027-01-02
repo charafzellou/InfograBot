@@ -14,7 +14,7 @@ Each folder is a full snapshot rather than a Git revision.
 | --- | --- |
 | `V.1/` | Project named `Banane`. The build compiles the stock GLUT shapes demo (`main.cpp`); `src/Robot.cpp` is a first figure that is not part of that build |
 | `V.2/` | Skybox, ground, textured block and an animated figure with cube limbs |
-| `V2.0.1/`, `V2.0.2/` | Same scene; the limbs are commented out while the body is rebuilt from cylinders |
+| `V2.0.1/`, `V2.0.2/` | Ground and block are disabled; the limbs are commented out while the body is rebuilt from cylinders |
 | `V2.0.3/` | Body and one arm. Sources only |
 | `V2.1/`, `V2.2/` | Ground, block and animation are disabled; textured figure with two arms, legs commented out. `V2.2` is the latest and changes the arm joints |
 
